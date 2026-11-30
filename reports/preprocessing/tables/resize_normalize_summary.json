@@ -1,0 +1,15 @@
+{
+    "target_size": 640,
+    "resize_method": "Letterbox",
+    "normalization": "pixel / 255.0",
+    "output_dtype": "float32",
+    "sample_count": 3,
+    "samples_by_split": {
+        "train": "GASAY_TNP_1_1_jpg.rf.9ed9e1cf9cd4d86143551d3994e9abd3.jpg",
+        "valid": "BANHGAO_ICHI_1_3_jpg.rf.f605ce67ea827acd8f334ba1859a7277.jpg",
+        "test": "test205_jpg.rf.ec995e8a7e52528c57b5843402d9117e.jpg"
+    },
+    "boxes_preserved": true,
+    "normalized_range_valid": true,
+    "full_dataset_modified": false
+}

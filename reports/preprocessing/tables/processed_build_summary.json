@@ -1,0 +1,31 @@
+{
+    "raw_images": 3330,
+    "processed_images": 3318,
+    "duplicate_quarantined": 9,
+    "empty_label_quarantined": 3,
+    "remaining_duplicate_groups": 0,
+    "raw_modified": false,
+    "splits": {
+        "train": {
+            "raw_images": 2339,
+            "processed_images": 2329,
+            "duplicate_quarantined": 9,
+            "empty_label_quarantined": 1,
+            "processed_objects": 2376
+        },
+        "valid": {
+            "raw_images": 661,
+            "processed_images": 659,
+            "duplicate_quarantined": 0,
+            "empty_label_quarantined": 2,
+            "processed_objects": 659
+        },
+        "test": {
+            "raw_images": 330,
+            "processed_images": 330,
+            "duplicate_quarantined": 0,
+            "empty_label_quarantined": 0,
+            "processed_objects": 2749
+        }
+    }
+}

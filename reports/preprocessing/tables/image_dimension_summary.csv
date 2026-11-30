@@ -1,0 +1,7 @@
+﻿dataset,split,images_readable,width_min,width_median,width_mean,width_max,height_min,height_median,height_mean,height_max,landscape,portrait,square,color_modes
+RAW,train,2339,168,4000,3372.63,4608,180,3000,2966.05,4608,1433,764,142,"{""RGB"": 2339}"
+RAW,valid,661,1015,4000,3387.34,4608,1015,3000,2996.43,4608,416,245,0,"{""RGB"": 661}"
+RAW,test,330,456,1500.0,1688.53,4608,470,1500.0,1471.42,3024,56,9,265,"{""RGB"": 330}"
+PROCESSED,train,2390,168,4000.0,3383.84,4608,180,3000.0,2983.85,4608,1473,810,107,"{""RGB"": 2390}"
+PROCESSED,valid,598,194,4000.0,3379.62,4608,225,3000.0,2957.8,4608,374,195,29,"{""RGB"": 598}"
+PROCESSED,test,330,456,1500.0,1688.53,4608,470,1500.0,1471.42,3024,56,9,265,"{""RGB"": 330}"

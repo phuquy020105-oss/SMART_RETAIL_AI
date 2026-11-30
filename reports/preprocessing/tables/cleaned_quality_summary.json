@@ -1,0 +1,60 @@
+{
+    "validation_status": "PASS",
+    "total_images": 3318,
+    "total_valid_bounding_boxes": 5784,
+    "total_empty_labels": 0,
+    "remaining_duplicate_groups": 0,
+    "total_errors": 0,
+    "yaml_paths": {
+        "train": {
+            "path": "/Users/phuquy/Documents/SMART_RETAIL_AI/dataset/processed/vietnamese_retail/train/images",
+            "exists": true
+        },
+        "val": {
+            "path": "/Users/phuquy/Documents/SMART_RETAIL_AI/dataset/processed/vietnamese_retail/valid/images",
+            "exists": true
+        },
+        "test": {
+            "path": "/Users/phuquy/Documents/SMART_RETAIL_AI/dataset/processed/vietnamese_retail/test/images",
+            "exists": true
+        }
+    },
+    "splits": [
+        {
+            "split": "train",
+            "images": 2329,
+            "labels": 2329,
+            "missing_labels": 0,
+            "orphan_labels": 0,
+            "empty_labels": 0,
+            "invalid_annotations": 0,
+            "unreadable_images": 0,
+            "valid_objects": 2376,
+            "classes_present": 147
+        },
+        {
+            "split": "valid",
+            "images": 659,
+            "labels": 659,
+            "missing_labels": 0,
+            "orphan_labels": 0,
+            "empty_labels": 0,
+            "invalid_annotations": 0,
+            "unreadable_images": 0,
+            "valid_objects": 659,
+            "classes_present": 41
+        },
+        {
+            "split": "test",
+            "images": 330,
+            "labels": 330,
+            "missing_labels": 0,
+            "orphan_labels": 0,
+            "empty_labels": 0,
+            "invalid_annotations": 0,
+            "unreadable_images": 0,
+            "valid_objects": 2749,
+            "classes_present": 134
+        }
+    ]
+}

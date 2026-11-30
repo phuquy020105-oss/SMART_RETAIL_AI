@@ -1,0 +1,7 @@
+﻿dataset,split,image_format,image_count
+PROCESSED,test,.jpg,330
+PROCESSED,train,.jpg,2390
+PROCESSED,valid,.jpg,598
+RAW,test,.jpg,330
+RAW,train,.jpg,2339
+RAW,valid,.jpg,661

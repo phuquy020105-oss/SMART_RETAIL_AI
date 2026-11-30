@@ -1,0 +1,51 @@
+{
+    "status": "PASS",
+    "total_images": 3318,
+    "total_objects": 5784,
+    "class_coverage": {
+        "train": 153,
+        "valid": 152,
+        "test": 134
+    },
+    "duplicate_groups": 0,
+    "test_preserved": true,
+    "splits": [
+        {
+            "split": "train",
+            "images": 2390,
+            "labels": 2390,
+            "missing_labels": 0,
+            "orphan_labels": 0,
+            "empty_labels": 0,
+            "invalid_annotations": 0,
+            "unreadable_images": 0,
+            "objects": 2408,
+            "classes_present": 153
+        },
+        {
+            "split": "valid",
+            "images": 598,
+            "labels": 598,
+            "missing_labels": 0,
+            "orphan_labels": 0,
+            "empty_labels": 0,
+            "invalid_annotations": 0,
+            "unreadable_images": 0,
+            "objects": 627,
+            "classes_present": 152
+        },
+        {
+            "split": "test",
+            "images": 330,
+            "labels": 330,
+            "missing_labels": 0,
+            "orphan_labels": 0,
+            "empty_labels": 0,
+            "invalid_annotations": 0,
+            "unreadable_images": 0,
+            "objects": 2749,
+            "classes_present": 134
+        }
+    ],
+    "errors": []
+}

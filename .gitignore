@@ -1,0 +1,75 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE and OS
+.DS_Store
+.idea/
+.vscode/
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dataset: exclude actual images, labels and archives
+dataset/*
+!dataset/raw/
+!dataset/processed/
+
+# Keep original dataset metadata only
+dataset/raw/*
+!dataset/raw/vietnamese_productions/
+dataset/raw/vietnamese_productions/*
+!dataset/raw/vietnamese_productions/data.yaml
+!dataset/raw/vietnamese_productions/README.dataset.txt
+!dataset/raw/vietnamese_productions/README.roboflow.txt
+
+# Keep processed dataset configuration only
+dataset/processed/*
+!dataset/processed/vietnamese_retail/
+!dataset/processed/vietnamese_retail_stratified/
+
+dataset/processed/vietnamese_retail/*
+!dataset/processed/vietnamese_retail/data.yaml
+
+dataset/processed/vietnamese_retail_stratified/*
+!dataset/processed/vietnamese_retail_stratified/data.yaml
+
+# Exclude large experiment figures, keep tables and reports
+reports/preprocessing/figures/
+
+# Generated outputs
+outputs/
+runs/
+wandb/
+mlruns/
+
+# Model weights and exported binaries
+*.pt
+*.pth
+*.onnx
+*.engine
+*.tflite
+*.h5
+*.keras
+
+# Dataset archives and temporary files
+*.zip
+*.tar
+*.tar.gz
+*.7z
+preprocessing_source_for_merge.txt
+reports/preprocessing/logs/

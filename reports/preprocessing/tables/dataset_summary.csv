@@ -1,0 +1,4 @@
+﻿split,images,label_files,missing_labels,orphan_labels,empty_labels,valid_objects,invalid_lines,classes_present,landscape,portrait,square
+train,2339,2339,0,0,1,2385,0,147,1433,764,142
+valid,661,661,0,0,2,659,0,41,416,245,0
+test,330,330,0,0,0,2749,0,134,56,9,265

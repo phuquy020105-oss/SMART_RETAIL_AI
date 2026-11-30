@@ -1,0 +1,53 @@
+{
+    "dataset_name": "Vietnamese Productions Classification",
+    "number_of_classes": 154,
+    "total_images": 3330,
+    "total_valid_objects": 5793,
+    "splits": [
+        {
+            "split": "train",
+            "images": 2339,
+            "label_files": 2339,
+            "missing_labels": 0,
+            "orphan_labels": 0,
+            "empty_labels": 1,
+            "valid_objects": 2385,
+            "invalid_lines": 0,
+            "classes_present": 147,
+            "landscape": 1433,
+            "portrait": 764,
+            "square": 142
+        },
+        {
+            "split": "valid",
+            "images": 661,
+            "label_files": 661,
+            "missing_labels": 0,
+            "orphan_labels": 0,
+            "empty_labels": 2,
+            "valid_objects": 659,
+            "invalid_lines": 0,
+            "classes_present": 41,
+            "landscape": 416,
+            "portrait": 245,
+            "square": 0
+        },
+        {
+            "split": "test",
+            "images": 330,
+            "label_files": 330,
+            "missing_labels": 0,
+            "orphan_labels": 0,
+            "empty_labels": 0,
+            "valid_objects": 2749,
+            "invalid_lines": 0,
+            "classes_present": 134,
+            "landscape": 56,
+            "portrait": 9,
+            "square": 265
+        }
+    ],
+    "classes_with_objects": 154,
+    "classes_without_objects": [],
+    "annotation_issue_count": 3
+}
