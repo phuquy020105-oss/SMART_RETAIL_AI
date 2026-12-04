@@ -1,4 +1,0 @@
-﻿split,raw_images,processed_images,duplicate_quarantined,empty_label_quarantined,processed_objects,image_label_pairs_validated
-train,2339,2329,9,1,2376,2329
-valid,661,659,0,2,659,659
-test,330,330,0,0,2749,330

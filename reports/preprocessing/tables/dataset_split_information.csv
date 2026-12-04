@@ -1,7 +1,0 @@
-﻿dataset,split,images,labels,objects,classes_present,percentage
-RAW,train,2339,2339,2385,147,70.24
-RAW,valid,661,661,659,41,19.85
-RAW,test,330,330,2749,134,9.91
-PROCESSED,train,2390,2390,2408,153,72.03
-PROCESSED,valid,598,598,627,152,18.02
-PROCESSED,test,330,330,2749,134,9.95

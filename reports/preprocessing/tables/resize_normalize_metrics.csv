@@ -1,4 +1,0 @@
-﻿split,source_image,original_width,original_height,output_width,output_height,original_pixel_min,original_pixel_max,normalized_pixel_min,normalized_pixel_max,normalized_pixel_mean,normalized_dtype,scale,pad_left,pad_top,boxes_before,boxes_after
-train,GASAY_TNP_1_1_jpg.rf.9ed9e1cf9cd4d86143551d3994e9abd3.jpg,4000,3000,640,640,0,255,0.0117647061124444,1.0,0.534109,float32,0.16,0,80,1,1
-valid,BANHGAO_ICHI_1_3_jpg.rf.f605ce67ea827acd8f334ba1859a7277.jpg,4032,3024,640,640,0,255,0.0,1.0,0.504373,float32,0.15873,0,80,1,1
-test,test205_jpg.rf.ec995e8a7e52528c57b5843402d9117e.jpg,1500,1500,640,640,0,255,0.0,1.0,0.682767,float32,0.426667,0,0,9,9

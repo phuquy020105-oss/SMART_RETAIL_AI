@@ -1,4 +1,0 @@
-﻿split,images,labels,missing_labels,orphan_labels,empty_labels,invalid_annotations,unreadable_images,objects,classes_present
-train,2390,2390,0,0,0,0,0,2408,153
-valid,598,598,0,0,0,0,0,627,152
-test,330,330,0,0,0,0,0,2749,134
