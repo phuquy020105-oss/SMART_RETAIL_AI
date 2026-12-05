@@ -1,0 +1,18 @@
+# Python environment: 3.10.20
+
+# Data processing
+numpy==1.26.4
+pandas==2.3.3
+
+# Image processing
+opencv-python==4.11.0.86
+Pillow==12.3.0
+
+# Visualization
+matplotlib==3.10.9
+seaborn==0.13.2
+
+# Deep learning and object detection
+torch==2.14.1
+torchvision==0.29.2
+ultralytics==8.4.222
