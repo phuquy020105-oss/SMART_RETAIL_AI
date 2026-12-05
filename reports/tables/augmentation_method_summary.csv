@@ -1,0 +1,9 @@
+﻿method,samples,objects_before,objects_after,objects_preserved
+Original,8,37,37,1.0
+Horizontal Flip,8,37,37,1.0
+Rotate +10,8,37,37,1.0
+Rotate -10,8,37,37,1.0
+Scale 0.9,8,37,37,1.0
+Scale 1.1,8,37,37,1.0
+Brightness +15%,8,37,37,1.0
+Contrast +15%,8,37,37,1.0

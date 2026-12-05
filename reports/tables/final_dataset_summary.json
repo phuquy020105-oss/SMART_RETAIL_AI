@@ -1,0 +1,279 @@
+{
+  "dataset": "DO AN THI GIAC MAY 3",
+  "task": "Object Detection",
+  "num_classes": 20,
+  "class_names": [
+    "01_Mi_GauDo",
+    "02_Mi_HaoHao",
+    "03_Mi_Kokomi",
+    "04_Sua_THtrueMilk",
+    "05_Sua_Vinamilk",
+    "06_NuocNgot_7Up",
+    "07_NuocNgot_Coca",
+    "08_NuocNgot_Pepsi",
+    "09_Khan_Dot",
+    "10_Khan_TopGia",
+    "11_Khan_Kinkin",
+    "12_Banh_Chocopie",
+    "13_Banh_Custas",
+    "14_Banh_LaiPhu",
+    "15_Keo_Kopiko",
+    "16_Keo_Pocky",
+    "17_Keo_Toppo",
+    "18_XaBong_Aiken",
+    "19_XaBong_Camay",
+    "20_XaBong_Lifebuoy"
+  ],
+  "splits": {
+    "train": {
+      "images": 7511,
+      "labels": 7511,
+      "objects": 29190,
+      "negative_images": 867,
+      "positive_images": 6644
+    },
+    "valid": {
+      "images": 716,
+      "labels": 716,
+      "objects": 2824,
+      "negative_images": 90,
+      "positive_images": 626
+    },
+    "test": {
+      "images": 356,
+      "labels": 356,
+      "objects": 1365,
+      "negative_images": 38,
+      "positive_images": 318
+    }
+  },
+  "total_images": 8583,
+  "total_objects": 33379,
+  "total_negative_images": 995,
+  "exact_duplicate_groups": 0,
+  "cross_split_source_groups": 0,
+  "invalid_annotations": 0,
+  "class_distribution": [
+    {
+      "class_id": 0,
+      "class_name": "01_Mi_GauDo",
+      "total_objects": 1715,
+      "train_objects": 1508,
+      "train_images": 1508,
+      "valid_objects": 146,
+      "valid_images": 146,
+      "test_objects": 61,
+      "test_images": 61
+    },
+    {
+      "class_id": 1,
+      "class_name": "02_Mi_HaoHao",
+      "total_objects": 1692,
+      "train_objects": 1464,
+      "train_images": 1464,
+      "valid_objects": 158,
+      "valid_images": 158,
+      "test_objects": 70,
+      "test_images": 70
+    },
+    {
+      "class_id": 2,
+      "class_name": "03_Mi_Kokomi",
+      "total_objects": 1649,
+      "train_objects": 1431,
+      "train_images": 1428,
+      "valid_objects": 151,
+      "valid_images": 150,
+      "test_objects": 67,
+      "test_images": 67
+    },
+    {
+      "class_id": 3,
+      "class_name": "04_Sua_THtrueMilk",
+      "total_objects": 1380,
+      "train_objects": 1212,
+      "train_images": 1212,
+      "valid_objects": 122,
+      "valid_images": 122,
+      "test_objects": 46,
+      "test_images": 46
+    },
+    {
+      "class_id": 4,
+      "class_name": "05_Sua_Vinamilk",
+      "total_objects": 1719,
+      "train_objects": 1503,
+      "train_images": 1500,
+      "valid_objects": 152,
+      "valid_images": 152,
+      "test_objects": 64,
+      "test_images": 64
+    },
+    {
+      "class_id": 5,
+      "class_name": "06_NuocNgot_7Up",
+      "total_objects": 1616,
+      "train_objects": 1412,
+      "train_images": 1412,
+      "valid_objects": 137,
+      "valid_images": 137,
+      "test_objects": 67,
+      "test_images": 67
+    },
+    {
+      "class_id": 6,
+      "class_name": "07_NuocNgot_Coca",
+      "total_objects": 1637,
+      "train_objects": 1413,
+      "train_images": 1413,
+      "valid_objects": 150,
+      "valid_images": 150,
+      "test_objects": 74,
+      "test_images": 74
+    },
+    {
+      "class_id": 7,
+      "class_name": "08_NuocNgot_Pepsi",
+      "total_objects": 1544,
+      "train_objects": 1374,
+      "train_images": 1371,
+      "valid_objects": 121,
+      "valid_images": 121,
+      "test_objects": 49,
+      "test_images": 49
+    },
+    {
+      "class_id": 8,
+      "class_name": "09_Khan_Dot",
+      "total_objects": 1755,
+      "train_objects": 1538,
+      "train_images": 1538,
+      "valid_objects": 143,
+      "valid_images": 143,
+      "test_objects": 74,
+      "test_images": 74
+    },
+    {
+      "class_id": 9,
+      "class_name": "10_Khan_TopGia",
+      "total_objects": 1682,
+      "train_objects": 1484,
+      "train_images": 1484,
+      "valid_objects": 130,
+      "valid_images": 129,
+      "test_objects": 68,
+      "test_images": 68
+    },
+    {
+      "class_id": 10,
+      "class_name": "11_Khan_Kinkin",
+      "total_objects": 1845,
+      "train_objects": 1617,
+      "train_images": 1617,
+      "valid_objects": 152,
+      "valid_images": 152,
+      "test_objects": 76,
+      "test_images": 76
+    },
+    {
+      "class_id": 11,
+      "class_name": "12_Banh_Chocopie",
+      "total_objects": 1540,
+      "train_objects": 1335,
+      "train_images": 1335,
+      "valid_objects": 135,
+      "valid_images": 135,
+      "test_objects": 70,
+      "test_images": 70
+    },
+    {
+      "class_id": 12,
+      "class_name": "13_Banh_Custas",
+      "total_objects": 1719,
+      "train_objects": 1505,
+      "train_images": 1502,
+      "valid_objects": 144,
+      "valid_images": 143,
+      "test_objects": 70,
+      "test_images": 70
+    },
+    {
+      "class_id": 13,
+      "class_name": "14_Banh_LaiPhu",
+      "total_objects": 1624,
+      "train_objects": 1424,
+      "train_images": 1421,
+      "valid_objects": 138,
+      "valid_images": 138,
+      "test_objects": 62,
+      "test_images": 62
+    },
+    {
+      "class_id": 14,
+      "class_name": "15_Keo_Kopiko",
+      "total_objects": 1731,
+      "train_objects": 1497,
+      "train_images": 1497,
+      "valid_objects": 157,
+      "valid_images": 156,
+      "test_objects": 77,
+      "test_images": 77
+    },
+    {
+      "class_id": 15,
+      "class_name": "16_Keo_Pocky",
+      "total_objects": 1787,
+      "train_objects": 1563,
+      "train_images": 1560,
+      "valid_objects": 144,
+      "valid_images": 144,
+      "test_objects": 80,
+      "test_images": 80
+    },
+    {
+      "class_id": 16,
+      "class_name": "17_Keo_Toppo",
+      "total_objects": 1652,
+      "train_objects": 1452,
+      "train_images": 1452,
+      "valid_objects": 129,
+      "valid_images": 129,
+      "test_objects": 71,
+      "test_images": 71
+    },
+    {
+      "class_id": 17,
+      "class_name": "18_XaBong_Aiken",
+      "total_objects": 1674,
+      "train_objects": 1479,
+      "train_images": 1476,
+      "valid_objects": 127,
+      "valid_images": 127,
+      "test_objects": 68,
+      "test_images": 68
+    },
+    {
+      "class_id": 18,
+      "class_name": "19_XaBong_Camay",
+      "total_objects": 1678,
+      "train_objects": 1455,
+      "train_images": 1452,
+      "valid_objects": 144,
+      "valid_images": 144,
+      "test_objects": 79,
+      "test_images": 79
+    },
+    {
+      "class_id": 19,
+      "class_name": "20_XaBong_Lifebuoy",
+      "total_objects": 1740,
+      "train_objects": 1524,
+      "train_images": 1521,
+      "valid_objects": 144,
+      "valid_images": 144,
+      "test_objects": 72,
+      "test_images": 72
+    }
+  ],
+  "cross_split_source_group_count": 0
+}

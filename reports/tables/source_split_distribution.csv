@@ -1,0 +1,4 @@
+﻿split,exported_images,unique_source_images,source_percentage
+train,7511,2504,70.02
+valid,716,716,20.02
+test,356,356,9.96

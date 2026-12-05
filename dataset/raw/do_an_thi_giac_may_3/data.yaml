@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 20
+names: ['01_Mi_GauDo', '02_Mi_HaoHao', '03_Mi_Kokomi', '04_Sua_THtrueMilk', '05_Sua_Vinamilk', '06_NuocNgot_7Up', '07_NuocNgot_Coca', '08_NuocNgot_Pepsi', '09_Khan_Dot', '10_Khan_TopGia', '11_Khan_Kinkin', '12_Banh_Chocopie', '13_Banh_Custas', '14_Banh_LaiPhu', '15_Keo_Kopiko', '16_Keo_Pocky', '17_Keo_Toppo', '18_XaBong_Aiken', '19_XaBong_Camay', '20_XaBong_Lifebuoy']
+
+roboflow:
+  workspace: yolo-k0abu
+  project: dof-an-thi-giac-may-3
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/yolo-k0abu/dof-an-thi-giac-may-3/dataset/1

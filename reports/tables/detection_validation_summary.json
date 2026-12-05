@@ -1,0 +1,65 @@
+{
+  "num_classes": 20,
+  "class_names": [
+    "01_Mi_GauDo",
+    "02_Mi_HaoHao",
+    "03_Mi_Kokomi",
+    "04_Sua_THtrueMilk",
+    "05_Sua_Vinamilk",
+    "06_NuocNgot_7Up",
+    "07_NuocNgot_Coca",
+    "08_NuocNgot_Pepsi",
+    "09_Khan_Dot",
+    "10_Khan_TopGia",
+    "11_Khan_Kinkin",
+    "12_Banh_Chocopie",
+    "13_Banh_Custas",
+    "14_Banh_LaiPhu",
+    "15_Keo_Kopiko",
+    "16_Keo_Pocky",
+    "17_Keo_Toppo",
+    "18_XaBong_Aiken",
+    "19_XaBong_Camay",
+    "20_XaBong_Lifebuoy"
+  ],
+  "splits": {
+    "train": {
+      "images": 7511,
+      "labels": 7511,
+      "objects": 29190,
+      "negative_images": 867,
+      "missing_labels": 0,
+      "extra_labels": 0,
+      "invalid_annotations": 0,
+      "tiny_boxes": 0
+    },
+    "valid": {
+      "images": 716,
+      "labels": 716,
+      "objects": 2824,
+      "negative_images": 90,
+      "missing_labels": 0,
+      "extra_labels": 0,
+      "invalid_annotations": 0,
+      "tiny_boxes": 0
+    },
+    "test": {
+      "images": 356,
+      "labels": 356,
+      "objects": 1365,
+      "negative_images": 38,
+      "missing_labels": 0,
+      "extra_labels": 0,
+      "invalid_annotations": 0,
+      "tiny_boxes": 0
+    }
+  },
+  "total_images": 8583,
+  "total_objects": 33379,
+  "total_negative_images": 995,
+  "exact_duplicate_groups": 0,
+  "cross_split_exact_duplicates": 0,
+  "cross_split_source_groups": 0,
+  "invalid_annotations": 0,
+  "corrupted_images": 0
+}

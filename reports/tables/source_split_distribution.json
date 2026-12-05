@@ -1,0 +1,24 @@
+{
+  "total_exported_images": 8583,
+  "total_unique_source_images": 3576,
+  "splits": [
+    {
+      "split": "train",
+      "exported_images": 7511,
+      "unique_source_images": 2504,
+      "source_percentage": 70.02
+    },
+    {
+      "split": "valid",
+      "exported_images": 716,
+      "unique_source_images": 716,
+      "source_percentage": 20.02
+    },
+    {
+      "split": "test",
+      "exported_images": 356,
+      "unique_source_images": 356,
+      "source_percentage": 9.96
+    }
+  ]
+}

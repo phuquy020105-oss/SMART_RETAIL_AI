@@ -1,0 +1,6 @@
+﻿split,file,line,class_id,issue,detail
+train,dataset/raw/do_an_thi_giac_may_3/train/labels/z7616116844350_95c2175b3f792ac2b97debb7ae12c9fe_jpg.rf.5577c61f45b6068a9261c3474cc059de.txt,1,5,TINY_POLYGON,Area=0.3750px2; BBox=0.5067x1.5206px
+train,dataset/raw/do_an_thi_giac_may_3/train/labels/z7616116844350_95c2175b3f792ac2b97debb7ae12c9fe_jpg.rf.5b30e60471457cc60f117677da27aebc.txt,1,5,TINY_POLYGON,Area=0.3750px2; BBox=0.2500x1.5000px
+train,dataset/raw/do_an_thi_giac_may_3/train/labels/z7616116844350_95c2175b3f792ac2b97debb7ae12c9fe_jpg.rf.cbd8cc0fb019136daa1f969f1fc730b8.txt,1,5,TINY_POLYGON,Area=0.3750px2; BBox=0.5564x1.5192px
+test,dataset/raw/do_an_thi_giac_may_3/test/labels/DSC03977_JPG_JPG_jpg.rf.5a2ba949f5afa13ba54dba18c30230b2.txt,2,5,TINY_POLYGON,Area=0.3395px2; BBox=0.5212x0.6515px
+test,dataset/raw/do_an_thi_giac_may_3/test/labels/z7669351119027_8c11396db38da33761b46880f1ab5a48_jpg.rf.ccbfc5992f9b07ecbcf7fdc677f842ea.txt,1,11,TINY_POLYGON,Area=0.0625px2; BBox=0.2500x0.2500px

@@ -24,40 +24,28 @@ env/
 # Jupyter
 .ipynb_checkpoints/
 
-# Dataset: exclude actual images, labels and archives
-dataset/*
-!dataset/raw/
-!dataset/processed/
+# Local dataset images and labels - keep locally
+dataset/raw/do_an_thi_giac_may_3/train/
+dataset/raw/do_an_thi_giac_may_3/valid/
+dataset/raw/do_an_thi_giac_may_3/test/
 
-# Keep original dataset metadata only
-dataset/raw/*
-!dataset/raw/vietnamese_productions/
-dataset/raw/vietnamese_productions/*
-!dataset/raw/vietnamese_productions/data.yaml
-!dataset/raw/vietnamese_productions/README.dataset.txt
-!dataset/raw/vietnamese_productions/README.roboflow.txt
+dataset/processed/vietnamese_retail/train/
+dataset/processed/vietnamese_retail/valid/
+dataset/processed/vietnamese_retail/test/
 
-# Keep processed dataset configuration only
-dataset/processed/*
-!dataset/processed/vietnamese_retail/
-!dataset/processed/vietnamese_retail_stratified/
-
-dataset/processed/vietnamese_retail/*
-!dataset/processed/vietnamese_retail/data.yaml
-
-dataset/processed/vietnamese_retail_stratified/*
-!dataset/processed/vietnamese_retail_stratified/data.yaml
-
-# Exclude large experiment figures, keep tables and reports
-reports/preprocessing/figures/
+# Dataset archives
+*.zip
+*.tar
+*.tar.gz
+*.7z
 
 # Generated outputs
-outputs/
 runs/
+outputs/
 wandb/
 mlruns/
 
-# Model weights and exported binaries
+# Model weights
 *.pt
 *.pth
 *.onnx
@@ -66,10 +54,6 @@ mlruns/
 *.h5
 *.keras
 
-# Dataset archives and temporary files
-*.zip
-*.tar
-*.tar.gz
-*.7z
+# Temporary files
+*.log
 preprocessing_source_for_merge.txt
-reports/preprocessing/logs/
