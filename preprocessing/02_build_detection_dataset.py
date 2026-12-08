@@ -148,6 +148,17 @@ def write_csv(path, rows, fields):
         writer.writerows(rows)
 
 
+def build_detection_config(names):
+    """Return portable Ultralytics paths relative to this data.yaml file."""
+    return {
+        "train": "train/images",
+        "val": "valid/images",
+        "test": "test/images",
+        "nc": len(names),
+        "names": names
+    }
+
+
 def main():
     if not RAW.exists():
         raise FileNotFoundError(RAW)
@@ -299,14 +310,7 @@ def main():
             print(f"{key}: {value}")
 
     # Tạo data.yaml riêng cho Detection
-    config = {
-        "path": ".",
-        "train": "train/images",
-        "val": "valid/images",
-        "test": "test/images",
-        "nc": len(names),
-        "names": names
-    }
+    config = build_detection_config(names)
 
     (OUT / "data.yaml").write_text(
         yaml.safe_dump(

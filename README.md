@@ -205,6 +205,15 @@ Các thư mục kết quả:
 - [ ] Phân tích lỗi nhận diện và cải thiện mô hình.
 - [ ] Xây dựng giao diện demo.
 
+## 8.1. Huấn luyện YOLO trên Google Colab
+
+Code train, đánh giá, robustness và demo nằm trong thư mục [`training/`](training/README.md).
+Luồng khuyến nghị là: viết code ở local → train/test trên Colab GPU → tải checkpoint
+`best.pt` thắng cuộc về local → chạy giao diện Streamlit. Hướng dẫn cell Colab đầy đủ:
+[`training/COLAB.md`](training/COLAB.md).
+
+Không commit ảnh dataset, `runs/` hoặc model weights `.pt` lên GitHub.
+
 ## 9. Nguồn dữ liệu và ghi nhận
 
 Dataset tham khảo: [ĐỒ ÁN THỊ GIÁC MÁY 3 - Roboflow Universe](https://universe.roboflow.com/yolo-k0abu/dof-an-thi-giac-may-3/dataset/1).

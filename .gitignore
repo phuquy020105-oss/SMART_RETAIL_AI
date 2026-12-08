@@ -32,6 +32,7 @@ dataset/raw/do_an_thi_giac_may_3/test/
 dataset/processed/vietnamese_retail/train/
 dataset/processed/vietnamese_retail/valid/
 dataset/processed/vietnamese_retail/test/
+dataset/derived/
 
 # Dataset archives
 *.zip
